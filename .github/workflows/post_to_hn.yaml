@@ -20,7 +20,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install requests beautifulsoup4 playwright
+          pip install requests playwright
           playwright install --with-deps
 
       - name: Post to Hacker News
